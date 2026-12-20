@@ -1,0 +1,13 @@
+========== BILL ==========
+
+No   Product       Price   Qty   Amount
+1    notebooks    100.00    5    500.00
+2    pen           20.00   10    200.00
+
+Total Amount          : 700.00
+Discount (0%)         : 0.00
+Final Amount to Pay   : 700.00
+
+Bill saved to bill_history.txt
+
+Thank you for using Product Discount Calculator!

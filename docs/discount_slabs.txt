@@ -1,0 +1,20 @@
+PRODUCT DISCOUNT CALCULATOR
+---------------------------
+
+Discount Structure:
+
+Purchase Amount       Discount
+
+Below Rs.1000             0%
+Rs.1000 - Rs.1999.99      5%
+Rs.2000 - Rs.4999.99     10%
+Rs.5000 - Rs.9999.99     15%
+Rs.10000 and above       20%
+
+Calculation:
+
+Discount Amount =
+Total Amount * Discount Percentage / 100
+
+Final Amount =
+Total Amount - Discount Amount

@@ -1,0 +1,9 @@
+*.exe
+*.out
+*.o
+*.tmp
+*.bak
+
+bill_history.txt
+
+.vscode/
