@@ -43,11 +43,11 @@ How to Run
 
 1. Clone the repository
 
-git clone https://github.com/YOUR-USERNAME/Product-Discount-Calculator.git
+git clone https://github.com/26it157-sindu/Product-Discount-Calculator.git
 
 2. Open the project folder
 
-cd Product-Discount-Calculator
+cd Product_Discount_Calculator
 
 3. Compile the program
 
